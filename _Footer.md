@@ -3,7 +3,7 @@
 <div align="center">
 
 <a href="https://github.com/Syl1g/DaSync">
-  <img src="https://raw.githubusercontent.com/Syl1g/DaSync/main/assets/logo.png" alt="DaSync Logo" height="36" />
+  <img src="https://raw.githubusercontent.com/Syl1g/DaSync/main/store/graphics/icon-512.png" alt="DaSync Logo" height="48" />
 </a>
 
 ### **DaSync** · *PC & Mobile Synchronization*
